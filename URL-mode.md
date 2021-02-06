@@ -1,0 +1,3 @@
+# URL mode
+
+When the Input Mode is in URL mode, the URL path must be linked to a **raw** JSON or XML file to read the data for the application. We recommend that you use Github to host your JSON or XML file. You can access the raw JSON or XML easily on the file page on Github. An easy way to make sure that you are using the raw file is that raw links on github are prefixed with raw. For example raw.github.com/ would be what you are looking for at the beginning of your linked file. 
